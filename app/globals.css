@@ -1,0 +1,55 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Raleway:wght@300;400;500;600&display=swap');
+@import "tailwindcss";
+
+@layer base {
+  html { scroll-behavior: smooth; }
+  body {
+    background-color: #080810;
+    color: #e8e6e0;
+    font-family: 'Raleway', system-ui, sans-serif;
+    font-weight: 400;
+    font-size: 18px;
+    -webkit-font-smoothing: antialiased;
+  }
+  ::selection { background: #c9a84c33; color: #e2c97a; }
+}
+
+@layer utilities {
+  .text-gradient-gold {
+    background: linear-gradient(135deg, #c9a84c 0%, #e2c97a 50%, #c9a84c 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+  .btn-gold {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.875rem 2rem;
+    background-color: #c9a84c;
+    color: #080810;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    font-size: 0.75rem;
+    transition: all 0.3s;
+  }
+  .btn-gold:hover { background-color: #e2c97a; }
+  .btn-outline {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.875rem 2rem;
+    border: 1px solid #c9a84c;
+    color: #c9a84c;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    font-size: 0.75rem;
+    transition: all 0.3s;
+  }
+  .btn-outline:hover { background-color: #c9a84c; color: #080810; }
+  .gold-line { display: block; width: 3rem; height: 1px; background-color: #c9a84c; margin: 1rem 0; }
+  .section-label { color: #c9a84c; font-size: 0.75rem; letter-spacing: 0.3em; text-transform: uppercase; }
+  .section-title { font-family: 'Cormorant Garamond', Georgia, serif; font-size: 2rem; color: #e8e6e0; font-weight: 300; }
+  .card { background-color: #0f1525; border: 1px solid #1e2a4a; padding: 1.5rem; transition: all 0.3s; }
+  .card:hover { border-color: #8a6f2e; }
+}
